@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T21:50:00.002378+00:00",
- "date_jst": "2027-01-01",
+ "generated_at": "2027-01-01T21:50:00.195647+00:00",
+ "date_jst": "2027-01-02",
  "window": {
-  "from": "2026-12-24T21:50:00.002378+00:00",
-  "to": "2026-12-31T21:50:00.002378+00:00",
+  "from": "2026-12-25T21:50:00.195647+00:00",
+  "to": "2027-01-01T21:50:00.195647+00:00",
   "days": 7
  },
  "notes": {
@@ -15,29 +15,29 @@
  "coverage": {
   "expected_hours": 168,
   "fr_hours_by_venue": {
-   "binance": 90,
-   "bitflyer": 89,
-   "bybit": 90,
-   "hyperliquid": 90,
-   "mexc": 89,
-   "okx": 89
+   "binance": 113,
+   "bitflyer": 112,
+   "bybit": 113,
+   "hyperliquid": 113,
+   "mexc": 112,
+   "okx": 112
   },
   "domestic_hours": {
-   "bitbank:btc_jpy": 90,
-   "bitbank:eth_jpy": 90,
-   "bitbank:xrp_jpy": 90,
-   "bitflyer:BTC_JPY": 90,
-   "bitflyer:ETH_JPY": 90,
-   "bitflyer:FX_BTC_JPY": 90,
-   "bitflyer:XRP_JPY": 90
+   "bitbank:btc_jpy": 113,
+   "bitbank:eth_jpy": 113,
+   "bitbank:xrp_jpy": 113,
+   "bitflyer:BTC_JPY": 113,
+   "bitflyer:ETH_JPY": 113,
+   "bitflyer:FX_BTC_JPY": 113,
+   "bitflyer:XRP_JPY": 113
   },
   "collection_errors_by_source": {
-   "fee_collector": 4,
+   "fee_collector": 5,
    "fr_export": 1,
    "fr_snapshot": 3,
    "funding_collector": 1,
    "listing_watch": 1,
-   "price_collector": 5
+   "price_collector": 6
   },
   "first_snapshot_ever": "2026-12-28T01:04:00.003083+00:00"
  },
@@ -45,24 +45,6 @@
   "source": "https://api.bitflyer.com/v1/getfundingratehistory?product_code=FX_BTC_JPY",
   "rate_sign": "正なら買い建玉が払い、売り建玉が受け取る",
   "confirmed_fr": [
-   {
-    "calculation_date_api": "2026-12-23T13:00:00",
-    "settlement_date_api": "2026-12-23T21:00:00",
-    "settlement_jst": "2026-12-24 06:00",
-    "rate": "0.0001"
-   },
-   {
-    "calculation_date_api": "2026-12-23T21:00:00",
-    "settlement_date_api": "2026-12-24T05:00:00",
-    "settlement_jst": "2026-12-24 14:00",
-    "rate": "0.00007"
-   },
-   {
-    "calculation_date_api": "2026-12-24T05:00:00",
-    "settlement_date_api": "2026-12-24T13:00:00",
-    "settlement_jst": "2026-12-24 22:00",
-    "rate": "0.0001"
-   },
    {
     "calculation_date_api": "2026-12-24T13:00:00",
     "settlement_date_api": "2026-12-24T21:00:00",
@@ -194,14 +176,27 @@
     "settlement_date_api": "2026-12-31T21:00:00",
     "settlement_jst": "2027-01-01 06:00",
     "rate": "0.00026"
+   },
+   {
+    "calculation_date_api": "2026-12-31T21:00:00",
+    "settlement_date_api": "2027-01-01T05:00:00",
+    "settlement_jst": "2027-01-01 14:00",
+    "rate": "0.0001"
+   },
+   {
+    "calculation_date_api": "2027-01-01T05:00:00",
+    "settlement_date_api": "2027-01-01T13:00:00",
+    "settlement_jst": "2027-01-01 22:00",
+    "rate": "0.0001"
+   },
+   {
+    "calculation_date_api": "2027-01-01T13:00:00",
+    "settlement_date_api": "2027-01-01T21:00:00",
+    "settlement_jst": "2027-01-02 06:00",
+    "rate": "0.0001"
    }
   ],
   "daily_sum_pct": [
-   {
-    "date_jst": "2026-12-24",
-    "count": 3,
-    "sum_pct": "0.0270"
-   },
    {
     "date_jst": "2026-12-25",
     "count": 3,
@@ -239,19 +234,18 @@
    },
    {
     "date_jst": "2027-01-01",
+    "count": 3,
+    "sum_pct": "0.0460"
+   },
+   {
+    "date_jst": "2027-01-02",
     "count": 1,
-    "sum_pct": "0.0260"
+    "sum_pct": "0.0100"
    }
   ],
   "item10": {
    "formula": "((直近7日のFR合計/7) - 0.04%/日) x 365 - (0.38% / 14日) x 365。比較基準+5%と比べるのは読む側",
    "days": [
-    {
-     "date_jst": "2026-12-25",
-     "fr_sum_7d_pct": "0.0970",
-     "fr_per_day_pct": "0.01386",
-     "annual_pct_after_costs": "-19.45"
-    },
     {
      "date_jst": "2026-12-26",
      "fr_sum_7d_pct": "0.0650",
@@ -287,100 +281,106 @@
      "fr_sum_7d_pct": "0.1430",
      "fr_per_day_pct": "0.02043",
      "annual_pct_after_costs": "-17.05"
+    },
+    {
+     "date_jst": "2027-01-01",
+     "fr_sum_7d_pct": "0.1590",
+     "fr_per_day_pct": "0.02271",
+     "annual_pct_after_costs": "-16.22"
     }
    ]
   }
  },
  "domestic": {
-  "hours_recorded": 90,
+  "hours_recorded": 113,
   "cfd_minus_spot_pct": {
    "bitflyer_FX_BTC_JPY_vs_bitflyer_BTC_JPY": {
-    "samples": 90,
-    "mean": "-0.0090",
+    "samples": 113,
+    "mean": "-0.0093",
     "min": "-0.1798",
     "max": "0.2069",
-    "last": "-0.0988"
+    "last": "-0.0339"
    },
    "bitflyer_FX_BTC_JPY_vs_bitbank_btc_jpy": {
-    "samples": 90,
-    "mean": "-0.0473",
+    "samples": 113,
+    "mean": "-0.0432",
     "min": "-0.2838",
     "max": "0.3149",
-    "last": "-0.1063"
+    "last": "-0.0212"
    }
   },
   "spot_cross_venue_pct": {
    "bitbank_minus_bitflyer_btc_pct": {
-    "samples": 90,
-    "mean": "0.0384",
+    "samples": 113,
+    "mean": "0.0339",
     "min": "-0.1853",
     "max": "0.1429",
-    "last": "0.0076"
+    "last": "-0.0127"
    },
    "bitbank_minus_bitflyer_eth_pct": {
-    "samples": 90,
-    "mean": "0.0421",
-    "min": "-0.0967",
+    "samples": 113,
+    "mean": "0.0012",
+    "min": "-0.3127",
     "max": "0.2589",
-    "last": "-0.0558"
+    "last": "-0.2069"
    },
    "bitbank_minus_bitflyer_xrp_pct": {
-    "samples": 90,
-    "mean": "0.0564",
+    "samples": 113,
+    "mean": "0.0411",
     "min": "-0.1764",
     "max": "0.3382",
-    "last": "-0.0676"
+    "last": "0.0275"
    }
   },
   "bid_ask_spread_pct": {
    "bitbank:btc_jpy": {
-    "samples": 90,
-    "mean": "0.0069",
+    "samples": 113,
+    "mean": "0.0065",
     "min": "0.0000",
     "max": "0.0561",
     "last": "0.0000"
    },
    "bitbank:eth_jpy": {
-    "samples": 90,
-    "mean": "0.0008",
+    "samples": 113,
+    "mean": "0.0007",
     "min": "0.0004",
     "max": "0.0171",
     "last": "0.0004"
    },
    "bitbank:xrp_jpy": {
-    "samples": 90,
-    "mean": "0.0012",
+    "samples": 113,
+    "mean": "0.0011",
     "min": "0.0008",
     "max": "0.0176",
     "last": "0.0008"
    },
    "bitflyer:BTC_JPY": {
-    "samples": 90,
-    "mean": "0.0711",
-    "min": "0.0119",
+    "samples": 113,
+    "mean": "0.0656",
+    "min": "0.0114",
     "max": "0.3506",
-    "last": "0.1365"
+    "last": "0.0430"
    },
    "bitflyer:ETH_JPY": {
-    "samples": 90,
-    "mean": "0.0936",
+    "samples": 113,
+    "mean": "0.1116",
     "min": "0.0038",
     "max": "0.3650",
-    "last": "0.0502"
+    "last": "0.2554"
    },
    "bitflyer:FX_BTC_JPY": {
-    "samples": 90,
-    "mean": "0.0258",
+    "samples": 113,
+    "mean": "0.0251",
     "min": "0.0059",
     "max": "0.1612",
-    "last": "0.0195"
+    "last": "0.0243"
    },
    "bitflyer:XRP_JPY": {
-    "samples": 90,
-    "mean": "0.1620",
+    "samples": 113,
+    "mean": "0.1599",
     "min": "0.0322",
     "max": "1.5159",
-    "last": "0.2653"
+    "last": "0.1232"
    }
   },
   "note": "価格は毎時の板の仲値((買+売)/2)。差は 1-2 を 2 で割った%"
@@ -392,15 +392,15 @@
    "base": "BTC",
    "reference": false,
    "annualized_pct": {
-    "samples": 89,
-    "mean": "11.75",
+    "samples": 112,
+    "mean": "11.59",
     "min": "1.10",
     "max": "28.47",
     "last": "10.95"
    },
    "adjusted_annualized_pct": {
-    "samples": 89,
-    "mean": "0.80",
+    "samples": 112,
+    "mean": "0.64",
     "min": "-9.86",
     "max": "17.52",
     "last": "0.00"
@@ -412,18 +412,18 @@
    "base": "BTC",
    "reference": true,
    "annualized_pct": {
-    "samples": 90,
-    "mean": "3.94",
+    "samples": 113,
+    "mean": "2.80",
     "min": "-12.11",
     "max": "10.95",
-    "last": "-2.19"
+    "last": "2.38"
    },
    "adjusted_annualized_pct": {
-    "samples": 90,
-    "mean": "-7.01",
+    "samples": 113,
+    "mean": "-8.15",
     "min": "-23.06",
     "max": "0.00",
-    "last": "-13.14"
+    "last": "-8.57"
    }
   },
   {
@@ -432,18 +432,18 @@
    "base": "BTC",
    "reference": false,
    "annualized_pct": {
-    "samples": 90,
-    "mean": "10.18",
-    "min": "-2.54",
+    "samples": 113,
+    "mean": "9.77",
+    "min": "-4.39",
     "max": "10.95",
-    "last": "10.95"
+    "last": "-4.39"
    },
    "adjusted_annualized_pct": {
-    "samples": 90,
-    "mean": "-0.77",
-    "min": "-13.49",
+    "samples": 113,
+    "mean": "-1.18",
+    "min": "-15.34",
     "max": "0.00",
-    "last": "0.00"
+    "last": "-15.34"
    }
   },
   {
@@ -452,18 +452,18 @@
    "base": "BTC",
    "reference": false,
    "annualized_pct": {
-    "samples": 89,
-    "mean": "6.15",
-    "min": "-4.05",
+    "samples": 112,
+    "mean": "4.78",
+    "min": "-4.38",
     "max": "10.95",
-    "last": "-3.50"
+    "last": "0.99"
    },
    "adjusted_annualized_pct": {
-    "samples": 89,
-    "mean": "-4.80",
-    "min": "-15.00",
+    "samples": 112,
+    "mean": "-6.17",
+    "min": "-15.33",
     "max": "0.00",
-    "last": "-14.45"
+    "last": "-9.96"
    }
   },
   {
@@ -472,18 +472,18 @@
    "base": "BTC",
    "reference": true,
    "annualized_pct": {
-    "samples": 89,
-    "mean": "5.41",
+    "samples": 112,
+    "mean": "4.94",
     "min": "-1.05",
     "max": "10.95",
-    "last": "9.44"
+    "last": "4.71"
    },
    "adjusted_annualized_pct": {
-    "samples": 89,
-    "mean": "-5.54",
+    "samples": 112,
+    "mean": "-6.01",
     "min": "-12.00",
     "max": "0.00",
-    "last": "-1.51"
+    "last": "-6.24"
    }
   },
   {
@@ -492,18 +492,18 @@
    "base": "ETH",
    "reference": true,
    "annualized_pct": {
-    "samples": 90,
-    "mean": "4.56",
+    "samples": 113,
+    "mean": "4.06",
     "min": "-16.92",
     "max": "10.95",
-    "last": "3.84"
+    "last": "1.37"
    },
    "adjusted_annualized_pct": {
-    "samples": 90,
-    "mean": "-6.39",
+    "samples": 113,
+    "mean": "-6.89",
     "min": "-27.87",
     "max": "0.00",
-    "last": "-7.11"
+    "last": "-9.58"
    }
   },
   {
@@ -512,18 +512,18 @@
    "base": "ETH",
    "reference": false,
    "annualized_pct": {
-    "samples": 90,
-    "mean": "8.08",
-    "min": "-12.28",
+    "samples": 113,
+    "mean": "6.42",
+    "min": "-23.90",
     "max": "10.95",
-    "last": "8.15"
+    "last": "-15.14"
    },
    "adjusted_annualized_pct": {
-    "samples": 90,
-    "mean": "-2.87",
-    "min": "-23.23",
+    "samples": 113,
+    "mean": "-4.53",
+    "min": "-34.85",
     "max": "0.00",
-    "last": "-2.80"
+    "last": "-26.09"
    }
   },
   {
@@ -532,18 +532,18 @@
    "base": "ETH",
    "reference": false,
    "annualized_pct": {
-    "samples": 89,
-    "mean": "5.43",
+    "samples": 112,
+    "mean": "5.38",
     "min": "-6.90",
     "max": "10.95",
-    "last": "0.44"
+    "last": "2.30"
    },
    "adjusted_annualized_pct": {
-    "samples": 89,
-    "mean": "-5.52",
+    "samples": 112,
+    "mean": "-5.57",
     "min": "-17.85",
     "max": "0.00",
-    "last": "-10.51"
+    "last": "-8.65"
    }
   },
   {
@@ -552,18 +552,18 @@
    "base": "ETH",
    "reference": true,
    "annualized_pct": {
-    "samples": 89,
-    "mean": "3.53",
+    "samples": 112,
+    "mean": "3.04",
     "min": "-6.17",
     "max": "9.84",
-    "last": "1.18"
+    "last": "0.85"
    },
    "adjusted_annualized_pct": {
-    "samples": 89,
-    "mean": "-7.42",
+    "samples": 112,
+    "mean": "-7.91",
     "min": "-17.12",
     "max": "-1.11",
-    "last": "-9.77"
+    "last": "-10.10"
    }
   },
   {
@@ -572,18 +572,18 @@
    "base": "SOL",
    "reference": true,
    "annualized_pct": {
-    "samples": 90,
-    "mean": "6.93",
+    "samples": 113,
+    "mean": "6.45",
     "min": "-24.27",
     "max": "10.95",
-    "last": "-1.17"
+    "last": "3.71"
    },
    "adjusted_annualized_pct": {
-    "samples": 90,
-    "mean": "-4.02",
+    "samples": 113,
+    "mean": "-4.50",
     "min": "-35.22",
     "max": "0.00",
-    "last": "-12.12"
+    "last": "-7.24"
    }
   },
   {
@@ -592,18 +592,18 @@
    "base": "SOL",
    "reference": false,
    "annualized_pct": {
-    "samples": 90,
-    "mean": "6.96",
+    "samples": 113,
+    "mean": "7.25",
     "min": "-19.68",
     "max": "10.95",
-    "last": "10.95"
+    "last": "-6.60"
    },
    "adjusted_annualized_pct": {
-    "samples": 90,
-    "mean": "-3.99",
+    "samples": 113,
+    "mean": "-3.70",
     "min": "-30.63",
     "max": "0.00",
-    "last": "0.00"
+    "last": "-17.55"
    }
   },
   {
@@ -612,18 +612,18 @@
    "base": "SOL",
    "reference": false,
    "annualized_pct": {
-    "samples": 89,
-    "mean": "5.68",
-    "min": "-14.67",
+    "samples": 112,
+    "mean": "4.95",
+    "min": "-17.19",
     "max": "10.95",
-    "last": "-13.25"
+    "last": "9.53"
    },
    "adjusted_annualized_pct": {
-    "samples": 89,
-    "mean": "-5.27",
-    "min": "-25.62",
+    "samples": 112,
+    "mean": "-6.00",
+    "min": "-28.14",
     "max": "0.00",
-    "last": "-24.20"
+    "last": "-1.42"
    }
   },
   {
@@ -632,25 +632,25 @@
    "base": "SOL",
    "reference": true,
    "annualized_pct": {
-    "samples": 89,
-    "mean": "6.60",
+    "samples": 112,
+    "mean": "5.51",
     "min": "-9.53",
     "max": "10.95",
-    "last": "-8.10"
+    "last": "-1.21"
    },
    "adjusted_annualized_pct": {
-    "samples": 89,
-    "mean": "-4.35",
+    "samples": 112,
+    "mean": "-5.44",
     "min": "-20.48",
     "max": "0.00",
-    "last": "-19.05"
+    "last": "-12.16"
    }
   }
  ],
  "spreads_mexc_hyperliquid": {
-  "hours": 90,
+  "hours": 113,
   "bases_compared": 165,
-  "bases_with_signal": 129,
+  "bases_with_signal": 137,
   "settings": {
    "benchmark_apr_pct": "3.3",
    "margin_pct": "5",
@@ -665,285 +665,285 @@
     "base": "SUPER",
     "mexc_symbol": "SUPER/USDT:USDT",
     "hyperliquid_symbol": "SUPER",
-    "hours_compared": 89,
-    "signal_hours": 69,
+    "hours_compared": 112,
+    "signal_hours": 87,
     "max_consecutive_signal_hours": 16,
-    "diff_annual_pct_mean": "140.83",
-    "net_annual_pct_mean": "123.63",
-    "net_annual_pct_last": "38.39",
-    "last_hour_utc": "2026-12-31T21",
+    "diff_annual_pct_mean": "120.66",
+    "net_annual_pct_mean": "103.45",
+    "net_annual_pct_last": "25.38",
+    "last_hour_utc": "2027-01-01T21",
     "last_short_venue": "hyperliquid",
-    "same_direction_share": "0.46",
-    "smaller_leg_open_interest_value_median": "389951",
+    "same_direction_share": "0.51",
+    "smaller_leg_open_interest_value_median": "386062",
     "last_volume_24h": {
-     "mexc": "265104",
-     "hyperliquid": "256160"
-    }
-   },
-   {
-    "base": "NOT",
-    "mexc_symbol": "NOT/USDT:USDT",
-    "hyperliquid_symbol": "NOT",
-    "hours_compared": 89,
-    "signal_hours": 68,
-    "max_consecutive_signal_hours": 14,
-    "diff_annual_pct_mean": "75.67",
-    "net_annual_pct_mean": "58.46",
-    "net_annual_pct_last": "-3.19",
-    "last_hour_utc": "2026-12-31T21",
-    "last_short_venue": "hyperliquid",
-    "same_direction_share": "0.57",
-    "smaller_leg_open_interest_value_median": "214959",
-    "last_volume_24h": {
-     "mexc": "138232",
-     "hyperliquid": "76396"
-    }
-   },
-   {
-    "base": "HYPER",
-    "mexc_symbol": "HYPER/USDT:USDT",
-    "hyperliquid_symbol": "HYPER",
-    "hours_compared": 89,
-    "signal_hours": 66,
-    "max_consecutive_signal_hours": 19,
-    "diff_annual_pct_mean": "157.00",
-    "net_annual_pct_mean": "139.80",
-    "net_annual_pct_last": "0.32",
-    "last_hour_utc": "2026-12-31T21",
-    "last_short_venue": "hyperliquid",
-    "same_direction_share": "0.62",
-    "smaller_leg_open_interest_value_median": "71775",
-    "last_volume_24h": {
-     "mexc": "116639",
-     "hyperliquid": "23770"
-    }
-   },
-   {
-    "base": "MEME",
-    "mexc_symbol": "MEME/USDT:USDT",
-    "hyperliquid_symbol": "MEME",
-    "hours_compared": 89,
-    "signal_hours": 64,
-    "max_consecutive_signal_hours": 10,
-    "diff_annual_pct_mean": "100.10",
-    "net_annual_pct_mean": "82.89",
-    "net_annual_pct_last": "-14.58",
-    "last_hour_utc": "2026-12-31T21",
-    "last_short_venue": "hyperliquid",
-    "same_direction_share": "0.72",
-    "smaller_leg_open_interest_value_median": "376965",
-    "last_volume_24h": {
-     "mexc": "223845",
-     "hyperliquid": "312464"
-    }
-   },
-   {
-    "base": "INIT",
-    "mexc_symbol": "INIT/USDT:USDT",
-    "hyperliquid_symbol": "INIT",
-    "hours_compared": 89,
-    "signal_hours": 63,
-    "max_consecutive_signal_hours": 12,
-    "diff_annual_pct_mean": "1099.66",
-    "net_annual_pct_mean": "1082.46",
-    "net_annual_pct_last": "212.01",
-    "last_hour_utc": "2026-12-31T21",
-    "last_short_venue": "hyperliquid",
-    "same_direction_share": "0.17",
-    "smaller_leg_open_interest_value_median": "1121202",
-    "last_volume_24h": {
-     "mexc": "1240803",
-     "hyperliquid": "1063332"
+     "mexc": "152527",
+     "hyperliquid": "125247"
     }
    },
    {
     "base": "GALA",
     "mexc_symbol": "GALA/USDT:USDT",
     "hyperliquid_symbol": "GALA",
-    "hours_compared": 89,
-    "signal_hours": 63,
-    "max_consecutive_signal_hours": 14,
-    "diff_annual_pct_mean": "63.31",
-    "net_annual_pct_mean": "46.11",
-    "net_annual_pct_last": "33.57",
-    "last_hour_utc": "2026-12-31T21",
-    "last_short_venue": "hyperliquid",
-    "same_direction_share": "0.78",
-    "smaller_leg_open_interest_value_median": "635994",
+    "hours_compared": 112,
+    "signal_hours": 86,
+    "max_consecutive_signal_hours": 16,
+    "diff_annual_pct_mean": "69.21",
+    "net_annual_pct_mean": "52.01",
+    "net_annual_pct_last": "56.80",
+    "last_hour_utc": "2027-01-01T21",
+    "last_short_venue": "mexc",
+    "same_direction_share": "0.37",
+    "smaller_leg_open_interest_value_median": "555259",
     "last_volume_24h": {
-     "mexc": "671544",
-     "hyperliquid": "322303"
+     "mexc": "324901",
+     "hyperliquid": "142236"
     }
    },
    {
-    "base": "BIGTIME",
-    "mexc_symbol": "BIGTIME/USDT:USDT",
-    "hyperliquid_symbol": "BIGTIME",
-    "hours_compared": 89,
-    "signal_hours": 62,
-    "max_consecutive_signal_hours": 14,
-    "diff_annual_pct_mean": "56.60",
-    "net_annual_pct_mean": "39.40",
-    "net_annual_pct_last": "-3.63",
-    "last_hour_utc": "2026-12-31T21",
-    "last_short_venue": "hyperliquid",
-    "same_direction_share": "0.73",
-    "smaller_leg_open_interest_value_median": "312467",
-    "last_volume_24h": {
-     "mexc": "134205",
-     "hyperliquid": "175228"
-    }
-   },
-   {
-    "base": "WLFI",
-    "mexc_symbol": "WLFI/USDT:USDT",
-    "hyperliquid_symbol": "WLFI",
-    "hours_compared": 89,
-    "signal_hours": 62,
+    "base": "MEME",
+    "mexc_symbol": "MEME/USDT:USDT",
+    "hyperliquid_symbol": "MEME",
+    "hours_compared": 112,
+    "signal_hours": 80,
     "max_consecutive_signal_hours": 10,
-    "diff_annual_pct_mean": "55.96",
-    "net_annual_pct_mean": "38.75",
-    "net_annual_pct_last": "58.21",
-    "last_hour_utc": "2026-12-31T21",
+    "diff_annual_pct_mean": "88.81",
+    "net_annual_pct_mean": "71.61",
+    "net_annual_pct_last": "14.79",
+    "last_hour_utc": "2027-01-01T21",
     "last_short_venue": "hyperliquid",
-    "same_direction_share": "0.54",
-    "smaller_leg_open_interest_value_median": "4941484",
+    "same_direction_share": "0.69",
+    "smaller_leg_open_interest_value_median": "343568",
     "last_volume_24h": {
-     "mexc": "1587515",
-     "hyperliquid": "1846855"
-    }
-   },
-   {
-    "base": "LUNC",
-    "mexc_symbol": "LUNC/USDT:USDT",
-    "hyperliquid_symbol": "kLUNC",
-    "hours_compared": 89,
-    "signal_hours": 57,
-    "max_consecutive_signal_hours": 8,
-    "diff_annual_pct_mean": "48.74",
-    "net_annual_pct_mean": "31.53",
-    "net_annual_pct_last": "31.30",
-    "last_hour_utc": "2026-12-31T21",
-    "last_short_venue": "hyperliquid",
-    "same_direction_share": "0.55",
-    "smaller_leg_open_interest_value_median": "603890",
-    "last_volume_24h": {
-     "mexc": "853845",
-     "hyperliquid": "78938"
+     "mexc": "201311",
+     "hyperliquid": "201405"
     }
    },
    {
     "base": "GRIFFAIN",
     "mexc_symbol": "GRIFFAIN/USDT:USDT",
     "hyperliquid_symbol": "GRIFFAIN",
-    "hours_compared": 89,
-    "signal_hours": 56,
+    "hours_compared": 112,
+    "signal_hours": 78,
     "max_consecutive_signal_hours": 13,
-    "diff_annual_pct_mean": "50.56",
-    "net_annual_pct_mean": "33.35",
-    "net_annual_pct_last": "-0.13",
-    "last_hour_utc": "2026-12-31T21",
+    "diff_annual_pct_mean": "54.56",
+    "net_annual_pct_mean": "37.36",
+    "net_annual_pct_last": "30.53",
+    "last_hour_utc": "2027-01-01T21",
     "last_short_venue": "mexc",
-    "same_direction_share": "0.83",
-    "smaller_leg_open_interest_value_median": "157615",
+    "same_direction_share": "0.86",
+    "smaller_leg_open_interest_value_median": "155644",
     "last_volume_24h": {
-     "mexc": "101608",
-     "hyperliquid": "55030"
+     "mexc": "99860",
+     "hyperliquid": "27566"
+    }
+   },
+   {
+    "base": "HYPER",
+    "mexc_symbol": "HYPER/USDT:USDT",
+    "hyperliquid_symbol": "HYPER",
+    "hours_compared": 112,
+    "signal_hours": 77,
+    "max_consecutive_signal_hours": 19,
+    "diff_annual_pct_mean": "130.71",
+    "net_annual_pct_mean": "113.50",
+    "net_annual_pct_last": "29.44",
+    "last_hour_utc": "2027-01-01T21",
+    "last_short_venue": "hyperliquid",
+    "same_direction_share": "0.60",
+    "smaller_leg_open_interest_value_median": "71085",
+    "last_volume_24h": {
+     "mexc": "109384",
+     "hyperliquid": "45259"
+    }
+   },
+   {
+    "base": "NOT",
+    "mexc_symbol": "NOT/USDT:USDT",
+    "hyperliquid_symbol": "NOT",
+    "hours_compared": 112,
+    "signal_hours": 77,
+    "max_consecutive_signal_hours": 14,
+    "diff_annual_pct_mean": "68.55",
+    "net_annual_pct_mean": "51.34",
+    "net_annual_pct_last": "-7.79",
+    "last_hour_utc": "2027-01-01T21",
+    "last_short_venue": "hyperliquid",
+    "same_direction_share": "0.54",
+    "smaller_leg_open_interest_value_median": "214658",
+    "last_volume_24h": {
+     "mexc": "126169",
+     "hyperliquid": "52625"
+    }
+   },
+   {
+    "base": "LUNC",
+    "mexc_symbol": "LUNC/USDT:USDT",
+    "hyperliquid_symbol": "kLUNC",
+    "hours_compared": 112,
+    "signal_hours": 77,
+    "max_consecutive_signal_hours": 15,
+    "diff_annual_pct_mean": "60.53",
+    "net_annual_pct_mean": "43.32",
+    "net_annual_pct_last": "-2.23",
+    "last_hour_utc": "2027-01-01T21",
+    "last_short_venue": "mexc",
+    "same_direction_share": "0.55",
+    "smaller_leg_open_interest_value_median": "600864",
+    "last_volume_24h": {
+     "mexc": "533467",
+     "hyperliquid": "27790"
+    }
+   },
+   {
+    "base": "BIGTIME",
+    "mexc_symbol": "BIGTIME/USDT:USDT",
+    "hyperliquid_symbol": "BIGTIME",
+    "hours_compared": 112,
+    "signal_hours": 76,
+    "max_consecutive_signal_hours": 14,
+    "diff_annual_pct_mean": "55.04",
+    "net_annual_pct_mean": "37.83",
+    "net_annual_pct_last": "-3.83",
+    "last_hour_utc": "2027-01-01T21",
+    "last_short_venue": "mexc",
+    "same_direction_share": "0.33",
+    "smaller_leg_open_interest_value_median": "299727",
+    "last_volume_24h": {
+     "mexc": "189606",
+     "hyperliquid": "320773"
+    }
+   },
+   {
+    "base": "WLFI",
+    "mexc_symbol": "WLFI/USDT:USDT",
+    "hyperliquid_symbol": "WLFI",
+    "hours_compared": 112,
+    "signal_hours": 76,
+    "max_consecutive_signal_hours": 14,
+    "diff_annual_pct_mean": "52.79",
+    "net_annual_pct_mean": "35.59",
+    "net_annual_pct_last": "20.02",
+    "last_hour_utc": "2027-01-01T21",
+    "last_short_venue": "mexc",
+    "same_direction_share": "0.43",
+    "smaller_leg_open_interest_value_median": "4890072",
+    "last_volume_24h": {
+     "mexc": "1026414",
+     "hyperliquid": "1166935"
+    }
+   },
+   {
+    "base": "INIT",
+    "mexc_symbol": "INIT/USDT:USDT",
+    "hyperliquid_symbol": "INIT",
+    "hours_compared": 112,
+    "signal_hours": 75,
+    "max_consecutive_signal_hours": 12,
+    "diff_annual_pct_mean": "975.61",
+    "net_annual_pct_mean": "958.41",
+    "net_annual_pct_last": "445.78",
+    "last_hour_utc": "2027-01-01T21",
+    "last_short_venue": "mexc",
+    "same_direction_share": "0.87",
+    "smaller_leg_open_interest_value_median": "1079820",
+    "last_volume_24h": {
+     "mexc": "760464",
+     "hyperliquid": "358268"
     }
    },
    {
     "base": "BANANA",
     "mexc_symbol": "BANANA/USDT:USDT",
     "hyperliquid_symbol": "BANANA",
-    "hours_compared": 89,
-    "signal_hours": 50,
+    "hours_compared": 112,
+    "signal_hours": 69,
     "max_consecutive_signal_hours": 20,
-    "diff_annual_pct_mean": "95.88",
-    "net_annual_pct_mean": "78.68",
-    "net_annual_pct_last": "194.48",
-    "last_hour_utc": "2026-12-31T21",
-    "last_short_venue": "mexc",
-    "same_direction_share": "0.66",
-    "smaller_leg_open_interest_value_median": "422585",
+    "diff_annual_pct_mean": "125.98",
+    "net_annual_pct_mean": "108.77",
+    "net_annual_pct_last": "157.03",
+    "last_hour_utc": "2027-01-01T21",
+    "last_short_venue": "hyperliquid",
+    "same_direction_share": "0.33",
+    "smaller_leg_open_interest_value_median": "709384",
     "last_volume_24h": {
-     "mexc": "2271171",
-     "hyperliquid": "3427848"
+     "mexc": "9375879",
+     "hyperliquid": "5860964"
     }
    },
    {
     "base": "CC",
     "mexc_symbol": "CC/USDT:USDT",
     "hyperliquid_symbol": "CC",
-    "hours_compared": 89,
-    "signal_hours": 44,
+    "hours_compared": 112,
+    "signal_hours": 52,
     "max_consecutive_signal_hours": 6,
-    "diff_annual_pct_mean": "31.92",
-    "net_annual_pct_mean": "14.71",
-    "net_annual_pct_last": "93.96",
-    "last_hour_utc": "2026-12-31T21",
+    "diff_annual_pct_mean": "29.98",
+    "net_annual_pct_mean": "12.77",
+    "net_annual_pct_last": "29.77",
+    "last_hour_utc": "2027-01-01T21",
     "last_short_venue": "mexc",
-    "same_direction_share": "0.46",
-    "smaller_leg_open_interest_value_median": "1246704",
+    "same_direction_share": "0.48",
+    "smaller_leg_open_interest_value_median": "1255423",
     "last_volume_24h": {
-     "mexc": "890566",
-     "hyperliquid": "3278592"
-    }
-   },
-   {
-    "base": "RUNE",
-    "mexc_symbol": "RUNE/USDT:USDT",
-    "hyperliquid_symbol": "RUNE",
-    "hours_compared": 89,
-    "signal_hours": 43,
-    "max_consecutive_signal_hours": 10,
-    "diff_annual_pct_mean": "70.07",
-    "net_annual_pct_mean": "52.86",
-    "net_annual_pct_last": "-17.21",
-    "last_hour_utc": "2026-12-31T21",
-    "last_short_venue": "mexc",
-    "same_direction_share": "0.39",
-    "smaller_leg_open_interest_value_median": "1356738",
-    "last_volume_24h": {
-     "mexc": "424718",
-     "hyperliquid": "365600"
+     "mexc": "1140604",
+     "hyperliquid": "1579059"
     }
    },
    {
     "base": "MOVE",
     "mexc_symbol": "MOVE/USDT:USDT",
     "hyperliquid_symbol": "MOVE",
-    "hours_compared": 89,
-    "signal_hours": 43,
+    "hours_compared": 112,
+    "signal_hours": 48,
     "max_consecutive_signal_hours": 6,
-    "diff_annual_pct_mean": "33.88",
-    "net_annual_pct_mean": "16.67",
-    "net_annual_pct_last": "-2.83",
-    "last_hour_utc": "2026-12-31T21",
-    "last_short_venue": "hyperliquid",
-    "same_direction_share": "0.66",
-    "smaller_leg_open_interest_value_median": "374622",
+    "diff_annual_pct_mean": "30.11",
+    "net_annual_pct_mean": "12.90",
+    "net_annual_pct_last": "-17.21",
+    "last_hour_utc": "2027-01-01T21",
+    "last_short_venue": "mexc",
+    "same_direction_share": "0.38",
+    "smaller_leg_open_interest_value_median": "374847",
     "last_volume_24h": {
-     "mexc": "155193",
-     "hyperliquid": "51762"
+     "mexc": "139900",
+     "hyperliquid": "158670"
     }
    },
    {
-    "base": "TRB",
-    "mexc_symbol": "TRB/USDT:USDT",
-    "hyperliquid_symbol": "TRB",
-    "hours_compared": 89,
-    "signal_hours": 42,
-    "max_consecutive_signal_hours": 12,
-    "diff_annual_pct_mean": "33.40",
-    "net_annual_pct_mean": "16.19",
-    "net_annual_pct_last": "-17.21",
-    "last_hour_utc": "2026-12-31T21",
-    "last_short_venue": "mexc",
-    "same_direction_share": "0.99",
-    "smaller_leg_open_interest_value_median": "579338",
+    "base": "RUNE",
+    "mexc_symbol": "RUNE/USDT:USDT",
+    "hyperliquid_symbol": "RUNE",
+    "hours_compared": 112,
+    "signal_hours": 47,
+    "max_consecutive_signal_hours": 10,
+    "diff_annual_pct_mean": "58.47",
+    "net_annual_pct_mean": "41.27",
+    "net_annual_pct_last": "7.10",
+    "last_hour_utc": "2027-01-01T21",
+    "last_short_venue": "hyperliquid",
+    "same_direction_share": "0.59",
+    "smaller_leg_open_interest_value_median": "1362111",
     "last_volume_24h": {
-     "mexc": "800055",
-     "hyperliquid": "403349"
+     "mexc": "287908",
+     "hyperliquid": "305725"
+    }
+   },
+   {
+    "base": "GOAT",
+    "mexc_symbol": "GOAT/USDT:USDT",
+    "hyperliquid_symbol": "GOAT",
+    "hours_compared": 112,
+    "signal_hours": 47,
+    "max_consecutive_signal_hours": 6,
+    "diff_annual_pct_mean": "40.70",
+    "net_annual_pct_mean": "23.49",
+    "net_annual_pct_last": "146.73",
+    "last_hour_utc": "2027-01-01T21",
+    "last_short_venue": "hyperliquid",
+    "same_direction_share": "0.65",
+    "smaller_leg_open_interest_value_median": "148224",
+    "last_volume_24h": {
+     "mexc": "132712",
+     "hyperliquid": "286279"
     }
    }
   ]
